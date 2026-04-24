@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Premium apparel fabric rolls and garment panels">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1F3A"/>
+      <stop offset="0.48" stop-color="#102E54"/>
+      <stop offset="1" stop-color="#071526"/>
+    </linearGradient>
+    <linearGradient id="clothA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#DCE3EB" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="clothB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFC107"/>
+      <stop offset="0.42" stop-color="#FFD96A"/>
+      <stop offset="1" stop-color="#D99B00"/>
+    </linearGradient>
+    <linearGradient id="shadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.42"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#020914" flood-opacity="0.42"/>
+    </filter>
+    <pattern id="weave" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M0 8H34M0 25H34M8 0V34M25 0V34" stroke="#ffffff" stroke-opacity="0.055" stroke-width="2"/>
+      <path d="M0 17H34M17 0V34" stroke="#FFC107" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <pattern id="fine" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 7H14M7 0V14" stroke="#0B1F3A" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#base)"/>
+  <rect width="1600" height="1000" fill="url(#weave)"/>
+  <circle cx="1290" cy="180" r="290" fill="#FFC107" opacity="0.18"/>
+  <circle cx="260" cy="760" r="300" fill="#ffffff" opacity="0.06"/>
+
+  <g filter="url(#softShadow)">
+    <path d="M-60 740C190 642 365 648 548 716C731 784 914 858 1122 770C1282 702 1458 683 1660 748V1040H-60Z" fill="#ffffff" opacity="0.11"/>
+    <path d="M-60 798C164 692 392 700 595 778C800 858 986 905 1188 826C1340 766 1484 756 1660 812V1040H-60Z" fill="url(#shadow)" opacity="0.46"/>
+  </g>
+
+  <g transform="translate(830 190)" filter="url(#softShadow)">
+    <path d="M164 0H520C570 0 610 40 610 90V690C610 740 570 780 520 780H164C114 780 74 740 74 690V90C74 40 114 0 164 0Z" fill="url(#clothA)"/>
+    <path d="M148 52H538V710H148Z" fill="#F7F9FC"/>
+    <path d="M148 52H538V710H148Z" fill="url(#fine)"/>
+    <path d="M208 128C250 168 296 190 346 190C396 190 442 168 484 128L534 212L486 250V632H206V250L158 212Z" fill="#ffffff"/>
+    <path d="M208 128C250 168 296 190 346 190C396 190 442 168 484 128L534 212L486 250V632H206V250L158 212Z" fill="url(#fine)" opacity="0.82"/>
+    <path d="M256 146C276 174 306 188 346 188C386 188 416 174 436 146" fill="none" stroke="#0B1F3A" stroke-opacity="0.22" stroke-width="12" stroke-linecap="round"/>
+    <path d="M206 250H486M206 632H486" stroke="#0B1F3A" stroke-opacity="0.12" stroke-width="5"/>
+    <path d="M164 0H520C570 0 610 40 610 90V690C610 740 570 780 520 780H164C114 780 74 740 74 690V90C74 40 114 0 164 0Z" fill="none" stroke="#ffffff" stroke-opacity="0.32" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(96 170)" filter="url(#softShadow)">
+    <ellipse cx="238" cy="92" rx="238" ry="92" fill="#E9EEF5"/>
+    <rect x="0" y="92" width="476" height="430" fill="#E9EEF5"/>
+    <ellipse cx="238" cy="522" rx="238" ry="92" fill="#C8D1DD"/>
+    <ellipse cx="238" cy="92" rx="166" ry="54" fill="#0B1F3A" opacity="0.88"/>
+    <ellipse cx="238" cy="92" rx="93" ry="29" fill="#FFC107" opacity="0.78"/>
+    <rect x="0" y="92" width="476" height="430" fill="url(#fine)" opacity="0.85"/>
+    <path d="M54 162C182 198 304 199 422 162M52 256C178 288 298 290 424 256M54 352C184 382 302 384 422 352" fill="none" stroke="#0B1F3A" stroke-opacity="0.14" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(365 380)" filter="url(#softShadow)">
+    <path d="M62 36H460C494 36 522 64 522 98V442C522 476 494 504 460 504H62C28 504 0 476 0 442V98C0 64 28 36 62 36Z" fill="#FFC107"/>
+    <path d="M62 36H460C494 36 522 64 522 98V442C522 476 494 504 460 504H62C28 504 0 476 0 442V98C0 64 28 36 62 36Z" fill="url(#fine)" opacity="0.45"/>
+    <path d="M150 144L260 96L374 144V222L334 202V412H190V202L150 222Z" fill="#0B1F3A" opacity="0.9"/>
+    <path d="M221 116C236 138 250 148 262 148C274 148 288 138 303 116" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="10" stroke-linecap="round"/>
+    <path d="M80 88H442M80 448H442" stroke="#ffffff" stroke-opacity="0.32" stroke-width="5"/>
+  </g>
+
+  <path d="M1220 85C1352 134 1435 225 1492 354" stroke="#FFC107" stroke-opacity="0.45" stroke-width="2" fill="none"/>
+  <path d="M88 878C230 824 402 830 560 902" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2" fill="none"/>
+</svg>
